@@ -20,6 +20,6 @@
     "co": "^4.6.0"
   },
   "devDependencies": {
-    "mongodb": "^2.1.18"
+    "mongodb": "^3.7.4"
   }
 }
